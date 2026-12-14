@@ -2,7 +2,7 @@ name: Build the Docker images and push them to the container registry
 
 on:
   push:
-    branches: ["master"]
+    branches: ["master","v2.5"]
   workflow_dispatch: # manual trigger
 
 jobs:
